@@ -1,6 +1,6 @@
 int main(){
 
-printf("hello wolrd");
+printf("hello wolrd\n");
 
 return 0;
 }
